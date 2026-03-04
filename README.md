@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Alexia 👋
 
-<!--
-**AlexiaSzabo/AlexiaSzabo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in backend development and databases.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- SQL
+- T-SQL
+- Object Oriented Programming
+- Git
+
+## Projects
+
+### ERP Sales Management Database
+SQL Server database for managing clients, invoices and stock.
+
+### Duck Social Network
+Java application simulating a social network with relational database.
+
+## GitHub
+
+Check out my projects:
+- ERP Sales Management Database
+- Duck Social Network
